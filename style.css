@@ -1,0 +1,62 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#e8f0fe; /* light blue background */
+    text-align:center;
+}
+
+.container{
+    width:900px;
+    margin:auto;
+    background:#ffffff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+h1{
+    color:#1b4f72; /* dark blue heading */
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2e86de; /* header blue */
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#d6eaf8; /* light blue hover */
+}
+
+.vote-btn{
+    background:#28b463; /* green vote button */
+    color:white;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    border-radius:6px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.vote-btn:hover{
+    background:#1d8348; /* darker green hover */
+}
+
+.blink{
+    animation: blink 1s infinite;
+}
+
+@keyframes blink{
+    0%{background:#e74c3c;color:white;}
+    50%{background:white;color:#e74c3c;}
+    100%{background:#e74c3c;color:white;}
+}
